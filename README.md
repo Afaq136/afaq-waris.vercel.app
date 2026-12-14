@@ -1,2 +1,3 @@
 # afaq-waris.vercel.app
-afaq-waris.vercel.app
+
+https://afaq-waris.vercel.app/
